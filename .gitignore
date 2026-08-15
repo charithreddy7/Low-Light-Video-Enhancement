@@ -1,0 +1,19 @@
+# MATLAB files
+*.asv
+
+# Generated enhanced videos
+*_enhanced.avi
+*_enhanced.mp4
+
+# Input videos
+*.mp4
+*.avi
+*.mov
+*.m4v
+
+# MATLAB temporary files
+*.autosave
+
+# OS files
+.DS_Store
+Thumbs.db
